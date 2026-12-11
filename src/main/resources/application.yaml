@@ -66,8 +66,8 @@ build-driver:
     git checkout refs/tags/%{scmTag}
     git_commit_id="$(git rev-parse HEAD)"
     if [[ "%{scmRevision}" != "\${git_commit_id}" ]]; then
-      echo "[ERROR] SCM Revision of request doesn't match the commit id from the scm tag"
-      echo "[ERROR] Aborting"
+      echo "SCM Revision of request doesn't match the commit id from the scm tag"
+      echo "Aborting"
       exit 1
     fi
     set +xe
